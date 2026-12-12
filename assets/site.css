@@ -1,0 +1,33 @@
+/* Inkimals site: sky blue, navy ink, sunny buttons and Fredoka, matching the app. */
+@font-face { font-family: 'Fredoka'; src: url('Fredoka_500Medium.ttf') format('truetype'); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: 'Fredoka'; src: url('Fredoka_700Bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+
+:root { --pink: #c2e8ff; --pink-deep: #8b5cf6; --ink: #1e2a47; --ink-soft: #3d4a6b; --cream: #fffdf6; --ginger: #ffc933; --ginger-edge: #e0a800; }
+* { box-sizing: border-box; }
+html { background: var(--pink); }
+body { margin: 0; min-height: 100vh; color: var(--ink); font: 400 17px/1.6 'Fredoka', ui-rounded, system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at 50% 0%, #e6f6ff 0, var(--pink) 420px) no-repeat, var(--pink); }
+a { color: var(--ink); text-decoration-color: var(--pink-deep); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { color: var(--pink-deep); }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+header { text-align: center; margin-bottom: 28px; }
+header img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 6px 0 rgba(30,42,71,0.14); }
+h1 { font-weight: 700; font-size: 44px; line-height: 1.1; margin: 18px 0 6px; letter-spacing: -0.5px; text-shadow: 0 3px 0 var(--cream); }
+.tagline { margin: 0; color: var(--ink-soft); font-size: 19px; }
+.card { background: var(--cream); border-radius: 24px; padding: 28px 28px 20px; margin: 20px 0; border-bottom: 6px solid #a9cbea; }
+h2 { font-weight: 700; font-size: 26px; line-height: 1.2; margin: 0 0 12px; }
+h3 { font-weight: 700; font-size: 19px; margin: 22px 0 4px; }
+h3:first-child { margin-top: 0; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+.button { display: inline-block; background: var(--ginger); color: var(--ink); font-weight: 700; font-size: 19px; text-decoration: none;
+  padding: 12px 28px; border-radius: 999px; border-bottom: 4px solid var(--ginger-edge); }
+.button:hover { color: var(--ink); filter: brightness(1.05); }
+.links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.links .button { background: var(--cream); border-bottom-color: #a9cbea; }
+.muted { color: var(--ink-soft); font-size: 15px; }
+nav { text-align: center; margin-top: 28px; font-size: 15px; }
+nav a { margin: 0 10px; }
+footer { text-align: center; color: var(--ink-soft); font-size: 14px; margin-top: 24px; }
+@media (max-width: 480px) { h1 { font-size: 36px; } .card { padding: 22px 20px 14px; } }
